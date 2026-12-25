@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <LocalizedNames>
+    <LocalizedName description="通話の実績" languagecode="1041" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="直近 30 日の通話の件数・平均時間と、折り返し待ちの一覧" languagecode="1041" />
+  </Descriptions>
+  <FormId>{f2fa8214-d140-5e3a-92d0-2f859b2bc2a0}</FormId>
+  <IsCustomizable>1</IsCustomizable>
+  <IsDefault>0</IsDefault>
+  <FormXml>
+    <forms type="dashboard">
+      <form>
+        <tabs>
+          <tab name="tab" id="{f2fa8214-d140-4e3a-92d0-000000000030}" showlabel="false" expanded="true" verticallayout="true">
+            <labels>
+              <label description="" languagecode="1041" />
+            </labels>
+            <columns>
+              <column width="100%">
+                <sections>
+                  <section showlabel="false" showbar="false" columns="2" name="sec1" id="{f2fa8214-d140-4e3a-92d0-000000000021}">
+                    <labels>
+                      <label description="" languagecode="1041" />
+                    </labels>
+                    <rows>
+                      <row>
+                        <cell colspan="1" rowspan="12" showlabel="true" id="{f2fa8214-d140-4e3a-92d0-000000000010}" auto="false">
+                          <labels>
+                            <label description="日別の件数と平均時間" languagecode="1041" />
+                          </labels>
+                          <control id="Component1" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <ViewId>{af43c8c4-a653-5db2-96d9-f7077b824b40}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <RelationshipName />
+                              <TargetEntityType>ya_log</TargetEntityType>
+                              <AutoExpand>Fixed</AutoExpand>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <ChartGridMode>Chart</ChartGridMode>
+                              <VisualizationId>{98279d8e-98a5-5e4e-beb7-e8ffdc908760}</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RecordsPerPage>10</RecordsPerPage>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell colspan="1" rowspan="12" showlabel="true" id="{f2fa8214-d140-4e3a-92d0-000000000011}" auto="false">
+                          <labels>
+                            <label description="分類別の件数と平均時間" languagecode="1041" />
+                          </labels>
+                          <control id="Component2" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <ViewId>{af43c8c4-a653-5db2-96d9-f7077b824b40}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <RelationshipName />
+                              <TargetEntityType>ya_log</TargetEntityType>
+                              <AutoExpand>Fixed</AutoExpand>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <ChartGridMode>Chart</ChartGridMode>
+                              <VisualizationId>{4543648e-62e6-5abc-bc1a-4afccbda8b3d}</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RecordsPerPage>10</RecordsPerPage>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                    </rows>
+                  </section>
+                  <section showlabel="false" showbar="false" columns="2" name="sec2" id="{f2fa8214-d140-4e3a-92d0-000000000022}">
+                    <labels>
+                      <label description="" languagecode="1041" />
+                    </labels>
+                    <rows>
+                      <row>
+                        <cell colspan="1" rowspan="12" showlabel="true" id="{f2fa8214-d140-4e3a-92d0-000000000012}" auto="false">
+                          <labels>
+                            <label description="担当者別の件数と平均時間" languagecode="1041" />
+                          </labels>
+                          <control id="Component3" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <ViewId>{af43c8c4-a653-5db2-96d9-f7077b824b40}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <RelationshipName />
+                              <TargetEntityType>ya_log</TargetEntityType>
+                              <AutoExpand>Fixed</AutoExpand>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <ChartGridMode>Chart</ChartGridMode>
+                              <VisualizationId>{0db8d172-8291-511b-90b0-4470c7b5c4b2}</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RecordsPerPage>10</RecordsPerPage>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell colspan="1" rowspan="12" showlabel="true" id="{f2fa8214-d140-4e3a-92d0-000000000013}" auto="false">
+                          <labels>
+                            <label description="折り返し待ち" languagecode="1041" />
+                          </labels>
+                          <control id="Component4" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <ViewId>{7bd71eee-5373-5939-934a-0c7203cde868}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <RelationshipName />
+                              <TargetEntityType>ya_log</TargetEntityType>
+                              <AutoExpand>Fixed</AutoExpand>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <ChartGridMode>Grid</ChartGridMode>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RecordsPerPage>10</RecordsPerPage>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                      <row />
+                    </rows>
+                  </section>
+                </sections>
+              </column>
+            </columns>
+          </tab>
+        </tabs>
+      </form>
+    </forms>
+  </FormXml>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsTabletEnabled>0</IsTabletEnabled>
+</Dashboard>

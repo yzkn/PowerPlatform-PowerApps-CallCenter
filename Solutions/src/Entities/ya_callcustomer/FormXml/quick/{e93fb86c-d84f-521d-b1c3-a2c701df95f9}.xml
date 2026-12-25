@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{e93fb86c-d84f-521d-b1c3-a2c701df95f9}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{76fd6f4f-aa0e-5ff9-a119-be4462964306}" IsUserDefined="1"><labels><label description="" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="false" showbar="false" IsUserDefined="0" id="{c3ad8b3f-0abf-5b03-b2b9-12506962edae}"><labels><label description="顧客" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{1bedb580-6eb8-5b94-bfe4-95c7a2f79955}"><labels><label description="Name" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{27654c83-29ec-5dc1-ba58-3ce70460b7f6}"><labels><label description="Phone" languagecode="1041" /></labels><control id="ya_phone" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_phone" /></cell></row>
+<row><cell id="{961c82b0-f5ef-5621-b333-655b1e19df2f}"><labels><label description="Note" languagecode="1041" /></labels><control id="ya_note" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_note" /></cell></row>
+</rows></section>
+                <section name="history" id="{e841d48d-ecbb-5567-96a4-b3a557dcd1fa}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="通話の履歴" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{d39b29e9-8a6d-5d7e-97e0-95831f703fc9}" locklevel="0" colspan="1" rowspan="8" showlabel="false">
+                        <labels><label description="通話の履歴" languagecode="1041" /></labels>
+                        <control id="grid_calls" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <ViewId>{acc8d4ce-89f6-5ef9-b6e1-20651e758d9c}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>ya_log_ya_customer_ya_callcustomer</RelationshipName>
+                            <TargetEntityType>ya_log</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+</sections></column></columns></tab></tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="顧客と過去の通話" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

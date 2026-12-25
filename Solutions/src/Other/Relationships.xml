@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_log" />
+  <EntityRelationship Name="lk_ya_log_createdby" />
+  <EntityRelationship Name="lk_ya_log_modifiedby" />
+  <EntityRelationship Name="owner_ya_log" />
+  <EntityRelationship Name="team_ya_log" />
+  <EntityRelationship Name="user_ya_log" />
+  <EntityRelationship Name="ya_Log_Personnel_SystemUser" />
+  <EntityRelationship Name="ya_log_ya_customer_ya_callcustomer" />
+</EntityRelationships>
