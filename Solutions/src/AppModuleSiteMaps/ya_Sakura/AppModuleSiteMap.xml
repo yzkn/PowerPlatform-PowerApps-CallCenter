@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppModuleSiteMap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SiteMapUniqueName>ya_Sakura</SiteMapUniqueName>
+  <EnableCollapsibleGroups>False</EnableCollapsibleGroups>
+  <ShowHome>True</ShowHome>
+  <ShowPinned>True</ShowPinned>
+  <ShowRecents>True</ShowRecents>
+  <SiteMap IntroducedVersion="7.0.0.0">
+    <Area Id="area_093c71c3" ResourceId="SitemapDesigner.NewTitle" DescriptionResourceId="SitemapDesigner.NewTitle" ShowGroups="true" IntroducedVersion="7.0.0.0">
+      <Titles>
+        <Title LCID="1041" Title="コールセンター" />
+      </Titles>
+      <Group Id="group_d60d9f6a" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1041" Title="Sakura" />
+        </Titles>
+        <SubArea Id="subarea_2edad701" Icon="/_imgs/imagestrips/transparent_spacer.gif" Entity="ya_log" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1041" Title="通話" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_98384911" Icon="/_imgs/imagestrips/transparent_spacer.gif" Entity="ya_callcustomer" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1041" Title="顧客" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_f2fa8214" Icon="/_imgs/imagestrips/transparent_spacer.gif" DefaultDashboard="f2fa8214-d140-5e3a-92d0-2f859b2bc2a0" Url="/workplace/home_dashboards.aspx" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1041" Title="通話の実績" />
+          </Titles>
+        </SubArea>
+      </Group>
+    </Area>
+  </SiteMap>
+  <LocalizedNames>
+    <LocalizedName description="Sakura" languagecode="1041" />
+  </LocalizedNames>
+</AppModuleSiteMap>
